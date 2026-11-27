@@ -1,14 +1,14 @@
 launcher-last-version-windows|0.1.2
-game-last-version-windows|0.1.11
-path-game-windows|https://www.dropbox.com/scl/fi/cw9fg4b9tzyeqjg9kmyty/RS-WINDOWS-0.1.11.zip?rlkey=se5ia0oerrsi6ixwqz0i74kvu&st=g70pubxl&dl=1
+game-last-version-windows|0.1.12
+path-game-windows|https://www.dropbox.com/scl/fi/2zqweazgsrspgiru68rxp/RS-WINDOWS-0.1.12.zip?rlkey=a2l8f6mpqj6f4gep0l90vh3xa&st=kz3ipato&dl=1
 path-launcher-windows|https://www.dropbox.com/scl/fi/ch6e8inrlh3w0yyx7tu55/RhythmSpellLauncher-0.1.2.exe?rlkey=k52b3rwncuglg2rbd4zqvmtfo&st=p57bwzru&dl=1
-new-features-windows|Version: 0.1.11/nl/Size: 323.73mb/nl/Features:/nl/- Showing time is added!/nl/- Redo-Undo system/nl/- Make keys compatible with actions system/nl/- Epileptic options/nl/- New UI/nl/- And a lot of features more!/nl/- Bug fixes of course
+new-features-windows|Version: 0.1.12/nl/Size: 346.86mb/nl/Features:/nl/- Malachite is updated!/nl/- Multi-selection for the editor!/nl/- Better sliders for Key-Keep/nl/- UI improved!/nl/- Multiple fonts to use/nl/- New animation/multimedia system/nl/- Actions: Now they can be relative or absolute, can use ease values and also there's a new action (Animation)/nl/- Bug fixes as usual
 
 launcher-last-version-linux|0.1.2
-game-last-version-linux|0.1.11
-path-game-linux|https://www.dropbox.com/scl/fi/0f4u9ctdih8kgi1cwtg9g/RS-LINUX-0.1.11.zip?rlkey=rou8a6vy1x07m89bjwamgxr7d&st=tblx9ac6&dl=1
+game-last-version-linux|0.1.12
+path-game-linux|https://www.dropbox.com/scl/fi/x6am8zqy9m8yf08jr8o3j/RS-LINUX-0.1.12.zip?rlkey=bxfhxam04yuybocbt73uvn2jz&st=twnos5hd&dl=1
 path-launcher-linux|https://www.dropbox.com/scl/fi/eudgi4x6lj13vbwyk1vam/RhythmSpellLauncher-0.1.2.x86_64?rlkey=tojugudydvacgvx8c762bnyra&st=ym5yxeac&dl=1
-new-features-linux|Version: 0.1.11/nl/Size: 314.07mb/nl/Features:/nl/- Showing time is added!/nl/- Redo-Undo system/nl/- Make keys compatible with actions system/nl/- Epileptic options/nl/- New UI/nl/- And a lot of features more!/nl/- Bug fixes of course
+new-features-linux|Version: 0.1.12/nl/Size: 337.06mb/nl/Features:/nl/- Malachite is updated!/nl/- Multi-selection for the editor!/nl/- Better sliders for Key-Keep/nl/- UI improved!/nl/- Multiple fonts to use/nl/- New animation/multimedia system/nl/- Actions: Now they can be relative or absolute, can use ease values and also there's a new action (Animation)/nl/- Bug fixes as usual
 
 launcher-last-version-mac|-1
 game-last-version-mac|-1
